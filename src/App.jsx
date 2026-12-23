@@ -168,7 +168,8 @@ export default function App() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <button className="brand" onClick={() => setActiveTool(null)}>
+        <div className="topbar-inner">
+          <button className="brand" onClick={() => setActiveTool(null)}>
           <div className="brand-badge">
             <img src="/favicon.png" alt="EG" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           </div>
@@ -243,6 +244,7 @@ export default function App() {
               </div>
             )}
           </div>
+        </div>
         </div>
       </header>
 

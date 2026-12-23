@@ -42,13 +42,8 @@
 }
 
 [data-theme="light"] .topbar {
-  background: linear-gradient(
-    90deg,
-    rgba(255, 122, 69, 0.28) 0%,
-    rgba(212, 248, 68, 0.28) 50%,
-    rgba(201, 184, 255, 0.32) 100%
-  );
-  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  background: var(--bg);
+  border-bottom: none;
 }
 
 * {
@@ -88,15 +83,14 @@ button {
   position: sticky;
   top: 0;
   z-index: 30;
-  backdrop-filter: blur(16px);
-  background: linear-gradient(
-    90deg,
-    rgba(255, 122, 69, 0.24) 0%,
-    rgba(212, 248, 68, 0.18) 50%,
-    rgba(201, 184, 255, 0.24) 100%
-  );
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-  padding: 14px 28px;
+  background: var(--bg);
+  padding: 18px 24px 8px;
+}
+
+.topbar-inner {
+  width: 100%;
+  max-width: 1192px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
