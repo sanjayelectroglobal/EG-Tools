@@ -42,7 +42,7 @@ export default function Login() {
       <div className="login-card">
         <div className="login-header">
           <div className="brand-badge">
-            <img src={egLogo} alt="EG" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+            <img src="/favicon.png" alt="EG" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           </div>
           <h1>EG Tools</h1>
           <p>Sign in with your approved account</p>

@@ -170,7 +170,7 @@ export default function App() {
       <header className="topbar">
         <button className="brand" onClick={() => setActiveTool(null)}>
           <div className="brand-badge">
-            <img src={egLogo} alt="EG" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+            <img src="/favicon.png" alt="EG" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           </div>
           <span>EG Tools</span>
         </button>
