@@ -8,7 +8,7 @@ import LabelCropperTool from "./components/LabelCropperTool";
 import egLogo from "./assets/eg-logo.png";
 
 const THEME_KEY = "eg_tools_theme";
-const EGLABELS_URL = import.meta.env.VITE_EGLABELS_URL || "http://localhost:5174";
+const EGLABELS_URL = import.meta.env.VITE_EGLABELS_URL || "/eglabels/index.html";
 
 export default function App() {
   const [session, setSession] = useState(null);
