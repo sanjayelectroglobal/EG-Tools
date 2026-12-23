@@ -15,7 +15,7 @@ export default function App() {
   const [authLoading, setAuthLoading] = useState(true);
   const [allowed, setAllowed] = useState(false);
   const [isOwner, setIsOwner] = useState(false);
-  const [theme, setTheme] = useState(() => localStorage.getItem(THEME_KEY) || "dark");
+  const [theme, setTheme] = useState(() => localStorage.getItem(THEME_KEY) || "light");
   const [activeTool, setActiveTool] = useState(null); // null | "cropper" | "merge" | "branding" | "access" | "password"
   const [searchQuery, setSearchQuery] = useState("");
   const [profileOpen, setProfileOpen] = useState(false);
