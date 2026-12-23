@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Eye, EyeOff, Lock } from "lucide-react";
 import { supabase } from "../lib/supabase";
-import egLogo from "../assets/eg-logo.jpg";
+import egLogo from "../assets/eg-logo.png";
 
 export default function Login() {
   const [email, setEmail] = useState("");
